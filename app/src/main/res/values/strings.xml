@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Moodle LMS</string>
+    <string name="back">Back</string>
+    <string name="progress">Progress</string>
+    <string name="sections">Sections</string>
+    <string name="activities">Activities</string>
+    <string name="activities_string">%1$d activities</string>
+    <string name="expand_all">Expand All</string>
+    <string name="collapse_all">Collapse All</string>
+    <string name="refresh">Refresh</string>
+    <string name="my_courses">My Courses</string>
+    <string name="search_courses">Search courses...</string>
+    <string name="grades">Grades</string>
+    <string name="overview">Overview</string>
+    <string name="course_grades">Course Grades</string>
+    <string name="courses">Courses</string>
+    <string name="avg_progress">Avg Progress</string>
+    <string name="completed">Completed</string>
+    <string name="_3_grade_items">3 grade items</string>
+    <string name="assignment">Assignment</string>
+    <string name="n_a">N/A</string>
+</resources>
